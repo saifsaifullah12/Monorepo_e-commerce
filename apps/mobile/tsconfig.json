@@ -1,0 +1,27 @@
+{
+  "extends": "../../node_modules/@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "react": [
+        "../../node_modules/@types/react"
+      ],
+      "react-native": [
+        "../../node_modules/react-native/types"
+      ],
+      "*": [
+        "node_modules/*",
+        "../../node_modules/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "nativewind-env.d.ts"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/Pods"
+  ]
+}

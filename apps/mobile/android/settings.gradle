@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    includeBuild("D:/Mobile_Testing/Monorepo-in-mobile/node_modules/@react-native/gradle-plugin")
+}
+
+plugins {
+    id("com.facebook.react.settings")
+}
+
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    ex.autolinkLibrariesFromCommand()
+}
+
+rootProject.name = 'TempApp'
+include ':app'
+
+includeBuild("D:/Mobile_Testing/Monorepo-in-mobile/node_modules/@react-native/gradle-plugin") {
+    dependencySubstitution {
+        substitute module("com.facebook.react:react-native-gradle-plugin") using project(":react-native-gradle-plugin")
+    }
+}

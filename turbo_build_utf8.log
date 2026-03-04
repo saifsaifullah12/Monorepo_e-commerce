@@ -1,0 +1,26 @@
+﻿node.exe : ΓÇó turbo 
+2.8.12
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" "C:\U
+sers\Admin\AppData\Roa
+ming\ ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (ΓÇó turbo    
+ 2.8.12:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  x Could not resolve 
+workspaces.
+  `-> Missing 
+`packageManager` 
+field in package.json
+
